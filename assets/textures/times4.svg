@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128"><defs><linearGradient id="gold" x2="0" y2="1">
+    <stop stop-color="#fff99b"/><stop offset=".5" stop-color="#ffda39"/>
+    <stop offset="1" stop-color="#ffa611"/></linearGradient></defs>
+    <rect width="128" height="128" fill="#dc7805"/>
+    <rect x="3" y="3" width="122" height="122" rx="15" fill="url(#gold)"/>
+    <g fill="#342052" stroke="#342052" stroke-linecap="round">
+    <path d="M17 49L47 79M17 79L47 49" stroke-width="12"/>
+    <text x="85" y="97" text-anchor="middle" font-family="Play" font-weight="700"
+          font-size="98" stroke-width="3">4</text></g></svg>

@@ -1,0 +1,234 @@
+{
+  "id": "weirdmm.wii-party-x-island",
+  "name": {
+    "fr": "Wii Party X",
+    "en": "Wii Party X"
+  },
+  "version": "0.2.9",
+  "icon": "wpx.png",
+  "conflicts": {
+    "weirdmm.wii-party-x": "*"
+  },
+  "authors": [
+    "WeirdMM"
+  ],
+  "description": {
+    "en": "Board Game Island with X Tokens, item shops, changing weather and a 100-step volcano climb.",
+    "fr": "Une aventure avec des jetons X, des boutiques, une météo changeante et une ascension de 100 cases."
+  },
+  "games": [
+    "SUPP01"
+  ],
+  "code": {
+    "mr001": {
+      "sources": [
+        "src/x_board.cpp",
+        "src/x_claw.cpp",
+        "src/x_host.cpp",
+        "src/x_spaces.cpp",
+        "src/x_ui.cpp",
+        "src/x_market.cpp",
+        "src/x_reward.cpp"
+      ],
+      "hooks": {
+        "Board_start": "X_boardStart",
+        "Board_store": "X_boardStore",
+        "Island_introWelcome": "X_introWelcome",
+        "SpaceManager_built": "X_spacesBuilt",
+        "Board_roundResults": "X_roundResults",
+        "Island_turnTelop": "X_volcanoBanner",
+        "Island_turnStart": "X_turnStart",
+        "Island_turnEnd": "X_turnEnd",
+        "Island_turnPrepared": "X_soloPrepared",
+        "Minigame_skip": "X_skipMinigame",
+        "Player_moveDice": "X_moveDice",
+        "Player_moveThirdDie": "X_moveThirdDie",
+        "Player_moveRolled": "X_moveRolled",
+        "Dice_face": "X_diceFace",
+        "Dice_doublesKind": "X_doublesKind",
+        "Dice_create": "X_diceCreate",
+        "Dice_rollThrown": "X_diceThrown",
+        "SpacePlusMinus_goal": "X_caveJumpGoal",
+        "IslandMap_setCaveView": "X_caveView",
+        "Player_step": "X_climbStep",
+        "Player_stopped": "X_climbStopped",
+        "CaveGoal_enter": "X_caveGoal",
+        "Island_calc": "X_calc",
+        "Minigame_pick": "X_minigamePick",
+        "SpaceManager_destroy": "X_spacesDestroyed",
+        "Island_destroy": "X_marketDestroy"
+      }
+    }
+  },
+  "messages": {
+    "en_EU": {
+      "m001_907": "\\[0\\] used\n\\[1\\]!",
+      "m001_908": "\\[0\\] slimed\n\\[1\\]!\nSnail roll next turn!",
+      "m001_909": "\\[0\\] is slimed...\nYour die shows 1 or 2!",
+      "m001_910": "Welcome to Wii Party X!\nStart with \\[0\\] X Tokens.\nA: Play  B: Test",
+      "m001_915": "No skull path!\nVolcano Test is off.",
+      "m001_916": "Volcano Test!\n\\[0\\] plays solo.\nWatch the exit!",
+      "m001_921": "Volcano Test!\nRoll one more step\nto reach the exit!",
+      "m001_911": "Oh no, \\[0\\]!\nBack to Start!",
+      "m001_914": "Volcano Test!\nRoll a 1 to reach\nthe skull!",
+      "m001_917": "Almost out...\nThe ground is cracking!",
+      "m001_918": "Deeper Volcano!\nClimb 100 steps.\nBeat each yellow gate!",
+      "m001_919": "Deeper Volcano\n\\[0\\] left to climb!\nKeep going!",
+      "m001_920": "You made it!\nThis exit is safe now!",
+      "m001_912": "Back to the start...",
+      "m001_930": "Sunny skies!\nRoll as usual.",
+      "m001_931": "Rain! Start on\na plain tile to slide\n1 extra space!",
+      "m001_932": "Thunderstorm!\nOne player may lose\nup to 3 X Tokens.",
+      "m001_933": "Tailwind!\nEveryone moves\n2 extra spaces!",
+      "m001_934": "Fog hides your roll!\nDoubles reveal\nthe full total.",
+      "m001_935": "Meteor shower!\nLand on a meteor,\nlose 4 X Tokens!",
+      "m001_936": "A rainbow!\nEarn double X Tokens\nthis round!",
+      "m001_937": "Zap! \\[0\\]\nlost \\[1\\] X Tokens!",
+      "m001_938": "Meteor strike!\n\\[0\\] lost\n\\[1\\] X Tokens!",
+      "m001_950": "Double Dice",
+      "m001_951": "Triple Dice",
+      "m001_952": "Lucky Die",
+      "m001_953": "Snail Slime"
+    }
+  },
+  "patches": [
+    {
+      "type": "files",
+      "files": [
+        {
+          "disc": "/mr001/pictures/wpx_mist.brtex",
+          "file": "disc/mr001/pictures/wpx_mist.brtex"
+        },
+        {
+          "disc": "/mr001/pictures/wpx_meteor.brtex",
+          "file": "disc/mr001/pictures/wpx_meteor.brtex"
+        },
+        {
+          "disc": "/mr001/pictures/wpx_times1.brtex",
+          "file": "disc/mr001/pictures/wpx_times1.brtex"
+        },
+        {
+          "disc": "/mr001/pictures/wpx_times2.brtex",
+          "file": "disc/mr001/pictures/wpx_times2.brtex"
+        },
+        {
+          "disc": "/mr001/pictures/wpx_times3.brtex",
+          "file": "disc/mr001/pictures/wpx_times3.brtex"
+        },
+        {
+          "disc": "/mr001/pictures/wpx_times4.brtex",
+          "file": "disc/mr001/pictures/wpx_times4.brtex"
+        },
+        {
+          "disc": "/mr001/pictures/wpx_times5.brtex",
+          "file": "disc/mr001/pictures/wpx_times5.brtex"
+        },
+        {
+          "disc": "/mr001/pictures/wpx_times6.brtex",
+          "file": "disc/mr001/pictures/wpx_times6.brtex"
+        },
+        {
+          "disc": "/layout/mod/wpx/market.arc",
+          "file": "disc/layout/mod/wpx/market.arc"
+        },
+        {
+          "disc": "/mr001/pictures/wpx_token.brtex",
+          "file": "disc/mr001/pictures/wpx_token.brtex"
+        },
+        {
+          "disc": "/mr001/pictures/wpx_shop.brtex",
+          "file": "disc/mr001/pictures/wpx_shop.brtex"
+        },
+        {
+          "disc": "/mr001/pictures/wpx_back.brtex",
+          "file": "disc/mr001/pictures/wpx_back.brtex"
+        }
+      ]
+    }
+  ],
+  "package": "version",
+  "theme": {
+    "colors": {
+      "bg": "#fff3f7",
+      "tint": "#ffd6e5",
+      "accent": "#d90d62",
+      "accent-soft": "#ff86b2",
+      "accent-deep": "#a00046",
+      "label": "#452841",
+      "grad-top": "#ff79af",
+      "grad-bottom": "#de095c",
+      "text": "#353442",
+      "muted": "#735e6b",
+      "surface": "#fff0f6",
+      "surface-soft": "#ffffff",
+      "line": "#f6c2d6",
+      "off": "#adcfd5",
+      "shadow": "10, 80, 106",
+      "scrim": "7, 38, 65",
+      "rail": "#ffe5f1",
+      "rail-line": "#ffc2da",
+      "dot": "#db1561"
+    },
+    "tagline": {
+      "en": "Win X Tokens in minigames and look for pink shopping bags on Board Game Island.",
+      "fr": "Gagne des jetons X dans les mini-jeux et repère les sacs roses sur le plateau."
+    },
+    "hero": [
+      {
+        "image": "theme/shop.png",
+        "x": 400,
+        "y": 238,
+        "size": 152
+      },
+      {
+        "image": "theme/dice.png",
+        "x": -15,
+        "y": 226,
+        "size": 225,
+        "motion": "wobble"
+      }
+    ],
+    "home": [
+      {
+        "image": "wpx.png",
+        "x": 600,
+        "y": 34,
+        "size": 52,
+        "motion": "wobble"
+      },
+      {
+        "image": "wpx.png",
+        "x": 1120,
+        "y": 65,
+        "size": 76,
+        "motion": "wobble"
+      },
+      {
+        "image": "wpx.png",
+        "x": 1210,
+        "y": 308,
+        "size": 38,
+        "motion": "wobble"
+      }
+    ],
+    "library": [
+      {
+        "image": "wpx.png",
+        "x": 1150,
+        "y": 52,
+        "size": 68,
+        "motion": "wobble"
+      }
+    ],
+    "modes": [
+      {
+        "mode": "board-game-island",
+        "image": "theme/dice.png",
+        "name": {
+          "en": "Board Game Island",
+          "fr": "L’île aux dés"
+        }
+      }
+    ]
+  }
+}

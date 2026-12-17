@@ -1,0 +1,22 @@
+# Local captures, tool dependencies and generated QA views
+/*.png
+tools/art/preview/
+__pycache__/
+*.py[cod]
+node_modules/
+*.log
+.venv/
+.env*
+
+# Never include base games, linked modules, emulator profiles or local backups
+*.iso
+*.wbfs
+*.rvz
+*.wia
+*.dol
+*.rel
+*.rel.lz
+*.wpmod
+*.zip
+.linked/
+Backups/

@@ -1,0 +1,30 @@
+{
+  "colors": {
+    "bg": "#fff3f7", "tint": "#ffd6e5", "accent": "#d90d62",
+    "accent-soft": "#ff86b2", "accent-deep": "#a00046", "label": "#452841",
+    "grad-top": "#ff79af", "grad-bottom": "#de095c", "text": "#353442",
+    "muted": "#735e6b", "surface": "#fff0f6", "surface-soft": "#ffffff",
+    "line": "#f6c2d6", "off": "#adcfd5", "shadow": "10, 80, 106",
+    "scrim": "7, 38, 65", "rail": "#ffe5f1", "rail-line": "#ffc2da", "dot": "#db1561"
+  },
+  "tagline": {
+    "en": "Win X Tokens in minigames and look for pink shopping bags on Board Game Island.",
+    "fr": "Gagne des jetons X dans les mini-jeux et repère les sacs roses sur le plateau."
+  },
+  "hero": [
+    {"image": "theme/shop.png", "x": 400, "y": 238, "size": 152},
+    {"image": "theme/dice.png", "x": -15, "y": 226, "size": 225, "motion": "wobble"}
+  ],
+  "home": [
+    {"image": "wpx.png", "x": 600, "y": 34, "size": 52, "motion": "wobble"},
+    {"image": "wpx.png", "x": 1120, "y": 65, "size": 76, "motion": "wobble"},
+    {"image": "wpx.png", "x": 1210, "y": 308, "size": 38, "motion": "wobble"}
+  ],
+  "library": [
+    {"image": "wpx.png", "x": 1150, "y": 52, "size": 68, "motion": "wobble"}
+  ],
+  "modes": [
+    {"mode": "board-game-island", "image": "theme/dice.png",
+     "name": {"en": "Board Game Island", "fr": "L’île aux dés"}}
+  ]
+}

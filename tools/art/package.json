@@ -1,0 +1,13 @@
+{
+  "name": "wiipartyx-art",
+  "private": true,
+  "description": "Tabletop pieces, Wii textures and layout compiler for Wii Party X",
+  "scripts": {
+    "build": "node build.cjs",
+    "check": "node build.cjs --check"
+  },
+  "dependencies": {
+    "@expo-google-fonts/play": "0.4.1",
+    "@resvg/resvg-js": "2.6.2"
+  }
+}
